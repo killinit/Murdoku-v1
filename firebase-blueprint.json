@@ -1,0 +1,37 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles and aggregate detective stats",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "casesSolved": { "type": "number" },
+        "totalScore": { "type": "number" },
+        "streak": { "type": "number" },
+        "rankTitle": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["email", "casesSolved", "totalScore"]
+    },
+    "savedGames": {
+      "title": "Saved Games",
+      "description": "User's solved and in-progress detective case files",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "era": { "type": "string" },
+        "size": { "type": "number" },
+        "suspectCount": { "type": "number" },
+        "solved": { "type": "boolean" },
+        "score": { "type": "number" },
+        "timeElapsed": { "type": "number" },
+        "date": { "type": "string" },
+        "board": { "type": "object" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "title", "solved"]
+    }
+  }
+}

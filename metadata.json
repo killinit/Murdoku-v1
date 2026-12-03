@@ -1,0 +1,6 @@
+{
+  "name": "Murdoku AI Game Generator",
+  "description": "Procedural murder mystery sudoku puzzle generator with shifting rules, dynamic difficulty scaling, custom era themes, PDF export, global leaderboards, dark mode, and multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
